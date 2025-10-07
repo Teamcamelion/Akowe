@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akowé - Formations courtes, impact durable</title>
+    <meta name="description" content="Plateforme de micro-formation certifiante pour le marché francophone. Développez vos compétences avec des cours de 30 min à 2h.">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One:wght@400&family=Comic+Neue:wght@300;400;700&family=Bubblegum+Sans&family=Kalam:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <!-- Logo -->
+                <div class="nav-logo">
+                    <a href="#home" class="logo">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span class="logo-text">Akowé</span>
+                    </a>
+                </div>
+
+                <!-- Navigation Menu -->
+                <ul class="nav-menu" id="nav-menu">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link">Accueil</a>
+                    </li>
+                <li class="nav-item">
+                    <a href="courses.html" class="nav-link">Cours</a>
+                </li>
+                    <li class="nav-item">
+                        <a href="#certifications" class="nav-link">Certifications</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" class="nav-link">À propos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+
+                <!-- Auth Buttons -->
+                <div class="nav-auth">
+                    <a href="#login" class="btn btn-outline">Connexion</a>
+                    <a href="#register" class="btn btn-primary">S'inscrire</a>
+                </div>
+
+                <!-- Mobile Menu Toggle -->
+                <div class="nav-toggle" id="nav-toggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Formations courtes,
+                    <span class="highlight">impact durable</span>
+                </h1>
+                <p class="hero-description">
+                    Développez vos compétences avec des micro-formations certifiantes 
+                    adaptées au marché francophone. De 30 minutes à 2 heures, 
+                    apprenez à votre rythme.
+                </p>
+                
+                <!-- Stats -->
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label">Cours disponibles</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">10K+</span>
+                        <span class="stat-label">Étudiants actifs</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">95%</span>
+                        <span class="stat-label">Satisfaction</span>
+                    </div>
+                </div>
+
+                <!-- CTA Buttons -->
+                <div class="hero-buttons">
+                    <a href="#courses" class="btn btn-primary btn-large">
+                        Commencer maintenant
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <button class="btn btn-outline btn-large" onclick="playDemo()">
+                        <i class="fas fa-play"></i>
+                        Voir la démo
+                    </button>
+                </div>
+            </div>
+
+            <!-- Hero Visual -->
+            <div class="hero-visual">
+                <div class="hero-course-card">
+                    <div class="course-header">
+                        <div class="course-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <div class="course-info">
+                            <h3>Marketing Digital</h3>
+                            <p>Niveau Débutant</p>
+                        </div>
+                    </div>
+                    
+                    <div class="course-meta">
+                        <div class="meta-item">
+                            <i class="fas fa-clock"></i>
+                            <span>45 minutes</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-users"></i>
+                            <span>1,234 étudiants</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-star"></i>
+                            <span>4.8/5 (89 avis)</span>
+                        </div>
+                    </div>
+                    
+                    <div class="course-footer">
+                        <span class="course-price">Gratuit</span>
+                        <button class="btn btn-primary btn-small">Commencer</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3>10,000+</h3>
+                        <p>Étudiants actifs</p>
+                        <span>Dans toute l'Afrique francophone</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3>500+</h3>
+                        <p>Cours disponibles</p>
+                        <span>De 30 min à 2h maximum</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3>15,000+</h3>
+                        <p>Certificats délivrés</p>
+                        <span>Reconnus par les employeurs</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-globe-africa"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3>12</h3>
+                        <p>Pays couverts</p>
+                        <span>Marché francophone</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Courses -->
+    <section id="courses" class="courses">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">
+                    <i class="fas fa-star"></i>
+                    <span>Populaire</span>
+                </div>
+                <h2>Cours populaires</h2>
+                <p>Découvrez nos formations les plus appréciées par la communauté. 
+                   Des compétences pratiques pour booster votre carrière.</p>
+                <div class="section-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label">Cours</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">10K+</span>
+                        <span class="stat-label">Étudiants</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">4.9</span>
+                        <span class="stat-label">Note moyenne</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="courses-grid">
+                <!-- Course 1 -->
+                <div class="course-card featured">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=250&fit=crop" alt="Marketing Digital">
+                        <div class="course-badge marketing">Marketing</div>
+                        <div class="course-level beginner">Débutant</div>
+                        <div class="course-overlay">
+                            <button class="play-btn" onclick="playCourse(1)">
+                                <i class="fas fa-play"></i>
+                            </button>
+                        </div>
+                        <div class="course-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 85%"></div>
+                            </div>
+                            <span class="progress-text">85% complété</span>
+                        </div>
+                    </div>
+                    <div class="course-content">
+                        <div class="course-header">
+                            <h3>Marketing Digital pour Débutants</h3>
+                            <div class="course-actions">
+                                <button class="action-btn favorite" onclick="toggleFavorite(1)">
+                                    <i class="fas fa-heart"></i>
+                                </button>
+                                <button class="action-btn share" onclick="shareCourse(1)">
+                                    <i class="fas fa-share-alt"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <p>Apprenez les bases du marketing digital en 45 minutes. Parfait pour les entrepreneurs et freelances.</p>
+                        
+                        <div class="course-meta">
+                            <div class="meta-row">
+                                <span class="meta-item"><i class="fas fa-clock"></i> 45 min</span>
+                                <span class="meta-item"><i class="fas fa-users"></i> 1,234</span>
+                                <span class="meta-item"><i class="fas fa-certificate"></i> Certificat</span>
+                            </div>
+                            <div class="rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span class="rating-text">4.8 (89 avis)</span>
+                            </div>
+                        </div>
+
+                        <div class="course-instructor">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=50&h=50&fit=crop&crop=face" alt="Marie Kouassi" class="instructor-avatar">
+                            <div class="instructor-info">
+                                <span class="instructor-name">Marie Kouassi</span>
+                                <span class="instructor-title">Expert Marketing</span>
+                            </div>
+                        </div>
+
+                        <div class="course-footer">
+                            <div class="price-section">
+                                <span class="price">Gratuit</span>
+                                <span class="price-original">Normalement 15,000 FCFA</span>
+                            </div>
+                            <button class="btn btn-primary btn-enroll" onclick="enrollCourse(1)">
+                                <i class="fas fa-play"></i>
+                                Commencer
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course 2 -->
+                <div class="course-card premium">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=250&fit=crop" alt="Excel Avancé">
+                        <div class="course-badge office">Bureautique</div>
+                        <div class="course-level intermediate">Intermédiaire</div>
+                        <div class="course-overlay">
+                            <button class="play-btn" onclick="playCourse(2)">
+                                <i class="fas fa-play"></i>
+                            </button>
+                        </div>
+                        <div class="course-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 60%"></div>
+                            </div>
+                            <span class="progress-text">60% complété</span>
+                        </div>
+                    </div>
+                    <div class="course-content">
+                        <div class="course-header">
+                            <h3>Excel Avancé - Tableaux de Bord</h3>
+                            <div class="course-actions">
+                                <button class="action-btn favorite" onclick="toggleFavorite(2)">
+                                    <i class="fas fa-heart"></i>
+                                </button>
+                                <button class="action-btn share" onclick="shareCourse(2)">
+                                    <i class="fas fa-share-alt"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <p>Maîtrisez les tableaux de bord Excel pour analyser vos données professionnelles efficacement.</p>
+                        
+                        <div class="course-meta">
+                            <div class="meta-row">
+                                <span class="meta-item"><i class="fas fa-clock"></i> 1h 30min</span>
+                                <span class="meta-item"><i class="fas fa-users"></i> 856</span>
+                                <span class="meta-item"><i class="fas fa-certificate"></i> Certificat</span>
+                            </div>
+                            <div class="rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span class="rating-text">4.9 (67 avis)</span>
+                            </div>
+                        </div>
+
+                        <div class="course-instructor">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=50&h=50&fit=crop&crop=face" alt="Jean-Baptiste Traoré" class="instructor-avatar">
+                            <div class="instructor-info">
+                                <span class="instructor-name">Jean-Baptiste Traoré</span>
+                                <span class="instructor-title">Expert Excel</span>
+                            </div>
+                        </div>
+
+                        <div class="course-footer">
+                            <div class="price-section">
+                                <span class="price">15,000 FCFA</span>
+                                <span class="price-original">25,000 FCFA</span>
+                            </div>
+                            <button class="btn btn-primary btn-enroll" onclick="enrollCourse(2)">
+                                <i class="fas fa-shopping-cart"></i>
+                                Acheter
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course 3 -->
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&h=250&fit=crop" alt="Gestion de Projet">
+                        <div class="course-badge">Management</div>
+                        <div class="course-level">Intermédiaire</div>
+                        <div class="course-overlay">
+                            <button class="play-btn" onclick="playCourse(3)">
+                                <i class="fas fa-play"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="course-content">
+                        <h3>Gestion de Projet Agile</h3>
+                        <p>Découvrez les méthodologies agiles pour gérer vos projets avec efficacité et flexibilité.</p>
+                        
+                        <div class="course-meta">
+                            <div class="meta-row">
+                                <span><i class="fas fa-clock"></i> 1h 15min</span>
+                                <span><i class="fas fa-users"></i> 2,103</span>
+                            </div>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>4.7 (156 avis)</span>
+                            </div>
+                        </div>
+
+                        <div class="course-instructor">
+                            <span>Par <strong>Fatou Diallo</strong></span>
+                        </div>
+
+                        <div class="course-footer">
+                            <span class="price">20,000 FCFA</span>
+                            <button class="btn btn-primary" onclick="enrollCourse(3)">Voir le cours</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course 4 -->
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=400&h=250&fit=crop" alt="Communication">
+                        <div class="course-badge">Soft Skills</div>
+                        <div class="course-level">Tous niveaux</div>
+                        <div class="course-overlay">
+                            <button class="play-btn" onclick="playCourse(4)">
+                                <i class="fas fa-play"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="course-content">
+                        <h3>Communication Professionnelle</h3>
+                        <p>Améliorez votre communication écrite et orale en contexte professionnel africain.</p>
+                        
+                        <div class="course-meta">
+                            <div class="meta-row">
+                                <span><i class="fas fa-clock"></i> 1h</span>
+                                <span><i class="fas fa-users"></i> 1,890</span>
+                            </div>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>4.9 (124 avis)</span>
+                            </div>
+                        </div>
+
+                        <div class="course-instructor">
+                            <span>Par <strong>Aminata Sall</strong></span>
+                        </div>
+
+                        <div class="course-footer">
+                            <span class="price">Gratuit</span>
+                            <button class="btn btn-primary" onclick="enrollCourse(4)">Voir le cours</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="courses-cta">
+                <button class="btn btn-dark btn-large" id="view-all-courses-btn">
+                    Voir tous les cours
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>Ce que disent nos étudiants</h2>
+                <p>Plus de 10,000 étudiants nous font confiance</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <blockquote>
+                        "Akowé m'a permis d'apprendre le marketing digital en seulement 45 minutes. 
+                        Parfait pour mon emploi du temps chargé !"
+                    </blockquote>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=100&h=100&fit=crop&crop=face" alt="Aminata Diallo">
+                        <div class="author-info">
+                            <h4>Aminata Diallo</h4>
+                            <p>Entrepreneure, Dakar</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <blockquote>
+                        "Les cours sont très pratiques et adaptés à notre contexte africain. 
+                        J'ai pu améliorer mes compétences en gestion de projet."
+                    </blockquote>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face" alt="Jean-Baptiste Kouassi">
+                        <div class="author-info">
+                            <h4>Jean-Baptiste Kouassi</h4>
+                            <p>Développeur, Abidjan</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <blockquote>
+                        "Interface intuitive et cours de qualité. 
+                        Les certificats sont un vrai plus pour mon CV !"
+                    </blockquote>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop&crop=face" alt="Fatou Sall">
+                        <div class="author-info">
+                            <h4>Fatou Sall</h4>
+                            <p>Étudiante, Bamako</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Prêt à développer vos compétences ?</h2>
+                <p>Rejoignez plus de 10,000 étudiants qui transforment leur carrière avec Akowé. 
+                   Commencez gratuitement dès aujourd'hui.</p>
+
+                <div class="cta-buttons">
+                    <a href="#register" class="btn btn-white btn-large">
+                        Commencer gratuitement
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#courses" class="btn btn-outline-white btn-large">
+                        Explorer les cours
+                    </a>
+                </div>
+
+                <div class="cta-features">
+                    <div class="feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Accès gratuit à 50+ cours</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Certificats reconnus</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Support communautaire</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span class="logo-text">Akowé</span>
+                    </div>
+                    <p>La plateforme de micro-formation certifiante qui transforme l'apprentissage 
+                       en Afrique francophone. Formations courtes, impact durable. Siège principal : Porto-Novo, Akonaboè - Bénin.</p>
+                    
+                    <div class="footer-contact">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>contact@akowe.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+229 XX XX XX XX</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Porto-Novo, Akonaboè - Bénin</span>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Plateforme</h4>
+                        <ul>
+                            <li><a href="#how-it-works">Comment ça marche</a></li>
+                            <li><a href="#courses">Nos cours</a></li>
+                            <li><a href="#certifications">Certifications</a></li>
+                            <li><a href="#pricing">Prix</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Support</h4>
+                        <ul>
+                            <li><a href="#help">Centre d'aide</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                            <li><a href="#faq">FAQ</a></li>
+                            <li><a href="#status">Statut</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Légal</h4>
+                        <ul>
+                            <li><a href="#terms">Conditions d'utilisation</a></li>
+                            <li><a href="#privacy">Politique de confidentialité</a></li>
+                            <li><a href="#legal">Mentions légales</a></li>
+                            <li><a href="#cgv">CGV</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2024 Akowé. Tous droits réservés.</p>
+                    <div class="footer-countries">
+                        <span>Pays supportés :</span>
+                        <div class="country-flags">
+                            <span title="Bénin (Siège principal - Porto-Novo)">🇧🇯</span>
+                            <span title="Côte d'Ivoire">🇨🇮</span>
+                            <span title="Sénégal">🇸🇳</span>
+                            <span title="Mali">🇲🇱</span>
+                            <span title="Burkina Faso">🇧🇫</span>
+                            <span title="Niger">🇳🇪</span>
+                            <span title="Tchad">🇹🇩</span>
+                            <span title="Cameroun">🇨🇲</span>
+                            <span title="RDC">🇨🇩</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top" onclick="scrollToTop()" aria-label="Retour en haut">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maîtriser HTML5 - Cours Complet | Akowé</title>
+    <style>
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f9fafb;
+        }
+        .header {
+            background: linear-gradient(135deg, #3b82f6, #22c55e);
+            color: white;
+            padding: 40px;
+            border-radius: 16px;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        .header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        .module {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        .module h2 {
+            color: #3b82f6;
+            border-bottom: 2px solid #e5e7eb;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        .objectif {
+            background: #f0f9ff;
+            border-left: 4px solid #3b82f6;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .exercice {
+            background: #f0fdf4;
+            border-left: 4px solid #22c55e;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .code {
+            background: #1f2937;
+            color: #f9fafb;
+            padding: 20px;
+            border-radius: 8px;
+            font-family: 'Courier New', monospace;
+            overflow-x: auto;
+            margin: 15px 0;
+        }
+        .quiz {
+            background: #fef3c7;
+            border-left: 4px solid #f59e0b;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .duree {
+            background: #f3f4f6;
+            padding: 10px 15px;
+            border-radius: 20px;
+            display: inline-block;
+            font-weight: 600;
+            color: #6b7280;
+        }
+        .niveau {
+            background: #dbeafe;
+            color: #1e40af;
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+        ul, ol {
+            margin: 15px 0;
+            padding-left: 25px;
+        }
+        li {
+            margin: 8px 0;
+        }
+        .highlight {
+            background: #fef3c7;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🚀 Maîtriser HTML5</h1>
+        <p>De zéro à héros en 45 minutes</p>
+        <div style="margin-top: 20px;">
+            <span class="duree">⏱️ 45 minutes</span>
+            <span class="niveau">📚 Débutant</span>
+        </div>
+    </div>
+
+    <div class="module">
+        <h2>📋 Introduction au cours</h2>
+        <p><strong>Bienvenue dans ce cours HTML5 !</strong> Vous allez apprendre les bases essentielles pour créer des sites web modernes et accessibles.</p>
+        
+        <div class="objectif">
+            <h3>🎯 Objectifs d'apprentissage</h3>
+            <ul>
+                <li>Comprendre la structure d'un document HTML5</li>
+                <li>Maîtriser les balises essentielles</li>
+                <li>Créer des formulaires interactifs</li>
+                <li>Optimiser pour l'accessibilité</li>
+                <li>Publier votre premier site web</li>
+            </ul>
+        </div>
+
+        <h3>📚 Prérequis</h3>
+        <ul>
+            <li>Aucune connaissance technique requise</li>
+            <li>Un éditeur de texte (Notepad++, VS Code, ou même le Bloc-notes)</li>
+            <li>Un navigateur web (Chrome, Firefox, Safari)</li>
+            <li>De la motivation ! 💪</li>
+        </ul>
+    </div>
+
+    <div class="module">
+        <h2>🏗️ Module 1 : Structure de base HTML5</h2>
+        <p><strong>Durée :</strong> 10 minutes</p>
+
+        <h3>Qu'est-ce que HTML5 ?</h3>
+        <p>HTML5 (HyperText Markup Language version 5) est le langage de balisage standard pour créer des pages web. C'est la <span class="highlight">fondation de tout site web</span>.</p>
+
+        <h3>Structure minimale d'un document HTML5</h3>
+        <div class="code">
+&lt;!DOCTYPE html&gt;
+&lt;html lang="fr"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Mon Premier Site&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Bonjour le monde !&lt;/h1&gt;
+    &lt;p&gt;Mon premier paragraphe HTML5.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+        </div>
+
+        <h3>Explication des balises :</h3>
+        <ul>
+            <li><code>&lt;!DOCTYPE html&gt;</code> : Déclare que c'est un document HTML5</li>
+            <li><code>&lt;html lang="fr"&gt;</code> : Racine du document, langue française</li>
+            <li><code>&lt;head&gt;</code> : Métadonnées (invisibles sur la page)</li>
+            <li><code>&lt;meta charset="UTF-8"&gt;</code> : Encodage des caractères</li>
+            <li><code>&lt;title&gt;</code> : Titre de l'onglet du navigateur</li>
+            <li><code>&lt;body&gt;</code> : Contenu visible de la page</li>
+        </ul>
+
+        <div class="exercice">
+            <h3>💻 Exercice pratique</h3>
+            <p><strong>Créez votre premier fichier HTML :</strong></p>
+            <ol>
+                <li>Ouvrez votre éditeur de texte</li>
+                <li>Copiez le code ci-dessus</li>
+                <li>Sauvegardez le fichier avec l'extension <code>.html</code></li>
+                <li>Ouvrez-le dans votre navigateur</li>
+            </ol>
+        </div>
+    </div>
+
+    <div class="module">
+        <h2>📝 Module 2 : Balises de contenu essentielles</h2>
+        <p><strong>Durée :</strong> 15 minutes</p>
+
+        <h3>Les balises de titre (H1 à H6)</h3>
+        <div class="code">
+&lt;h1&gt;Titre principal (le plus important)&lt;/h1&gt;
+&lt;h2&gt;Sous-titre&lt;/h2&gt;
+&lt;h3&gt;Sous-sous-titre&lt;/h3&gt;
+&lt;h4&gt;Titre de niveau 4&lt;/h4&gt;
+&lt;h5&gt;Titre de niveau 5&lt;/h5&gt;
+&lt;h6&gt;Titre de niveau 6 (le moins important)&lt;/h6&gt;
+        </div>
+
+        <h3>Balises de texte</h3>
+        <div class="code">
+&lt;p&gt;Ceci est un paragraphe.&lt;/p&gt;
+&lt;strong&gt;Texte en gras (important)&lt;/strong&gt;
+&lt;em&gt;Texte en italique (emphase)&lt;/em&gt;
+&lt;mark&gt;Texte surligné&lt;/mark&gt;
+&lt;small&gt;Texte plus petit&lt;/small&gt;
+&lt;del&gt;Texte barré&lt;/del&gt;
+&lt;ins&gt;Texte inséré&lt;/ins&gt;
+        </div>
+
+        <h3>Listes</h3>
+        <div class="code">
+&lt;!-- Liste à puces --&gt;
+&lt;ul&gt;
+    &lt;li&gt;Premier élément&lt;/li&gt;
+    &lt;li&gt;Deuxième élément&lt;/li&gt;
+    &lt;li&gt;Troisième élément&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;!-- Liste numérotée --&gt;
+&lt;ol&gt;
+    &lt;li&gt;Première étape&lt;/li&gt;
+    &lt;li&gt;Deuxième étape&lt;/li&gt;
+    &lt;li&gt;Troisième étape&lt;/li&gt;
+&lt;/ol&gt;
+        </div>
+
+        <h3>Liens et images</h3>
+        <div class="code">
+&lt;!-- Lien vers une autre page --&gt;
+&lt;a href="https://www.akowe.com"&gt;Visitez Akowé&lt;/a&gt;
+
+&lt;!-- Lien vers une section de la même page --&gt;
+&lt;a href="#section1"&gt;Aller à la section 1&lt;/a&gt;
+
+&lt;!-- Image --&gt;
+&lt;img src="image.jpg" alt="Description de l'image" width="300" height="200"&gt;
+        </div>
+
+        <div class="exercice">
+            <h3>💻 Exercice pratique</h3>
+            <p><strong>Créez une page de présentation :</strong></p>
+            <ol>
+                <li>Utilisez un titre H1 avec votre nom</li>
+                <li>Ajoutez un paragraphe de présentation</li>
+                <li>Créez une liste de vos compétences</li>
+                <li>Ajoutez un lien vers votre réseau social préféré</li>
+            </ol>
+        </div>
+    </div>
+
+    <div class="module">
+        <h2>🏷️ Module 3 : Balises sémantiques HTML5</h2>
+        <p><strong>Durée :</strong> 10 minutes</p>
+
+        <p>Les balises sémantiques donnent du <span class="highlight">sens au contenu</span> et améliorent l'accessibilité.</p>
+
+        <div class="code">
+&lt;header&gt;
+    &lt;h1&gt;Titre du site&lt;/h1&gt;
+    &lt;nav&gt;
+        &lt;a href="#accueil"&gt;Accueil&lt;/a&gt;
+        &lt;a href="#services"&gt;Services&lt;/a&gt;
+        &lt;a href="#contact"&gt;Contact&lt;/a&gt;
+    &lt;/nav&gt;
+&lt;/header&gt;
+
+&lt;main&gt;
+    &lt;article&gt;
+        &lt;header&gt;
+            &lt;h2&gt;Titre de l'article&lt;/h2&gt;
+            &lt;p&gt;Publié le &lt;time datetime="2024-01-15"&gt;15 janvier 2024&lt;/time&gt;&lt;/p&gt;
+        &lt;/header&gt;
+        &lt;p&gt;Contenu de l'article...&lt;/p&gt;
+    &lt;/article&gt;
+    
+    &lt;aside&gt;
+        &lt;h3&gt;Articles connexes&lt;/h3&gt;
+        &lt;ul&gt;
+            &lt;li&gt;&lt;a href="#"&gt;Article 1&lt;/a&gt;&lt;/li&gt;
+            &lt;li&gt;&lt;a href="#"&gt;Article 2&lt;/a&gt;&lt;/li&gt;
+        &lt;/ul&gt;
+    &lt;/aside&gt;
+&lt;/main&gt;
+
+&lt;footer&gt;
+    &lt;p&gt;&copy; 2024 Mon Site Web. Tous droits réservés.&lt;/p&gt;
+&lt;/footer&gt;
+        </div>
+
+        <h3>Balises sémantiques importantes :</h3>
+        <ul>
+            <li><code>&lt;header&gt;</code> : En-tête de page ou de section</li>
+            <li><code>&lt;nav&gt;</code> : Navigation principale</li>
+            <li><code>&lt;main&gt;</code> : Contenu principal unique</li>
+            <li><code>&lt;article&gt;</code> : Contenu autonome (article, post)</li>
+            <li><code>&lt;section&gt;</code> : Section thématique</li>
+            <li><code>&lt;aside&gt;</code> : Contenu secondaire (sidebar)</li>
+            <li><code>&lt;footer&gt;</code> : Pied de page</li>
+        </ul>
+    </div>
+
+    <div class="module">
+        <h2>📋 Module 4 : Formulaires HTML5</h2>
+        <p><strong>Durée :</strong> 10 minutes</p>
+
+        <h3>Structure de base d'un formulaire</h3>
+        <div class="code">
+&lt;form action="/traitement" method="POST"&gt;
+    &lt;fieldset&gt;
+        &lt;legend&gt;Informations personnelles&lt;/legend&gt;
+        
+        &lt;label for="nom"&gt;Nom complet :&lt;/label&gt;
+        &lt;input type="text" id="nom" name="nom" required&gt;
+        
+        &lt;label for="email"&gt;Email :&lt;/label&gt;
+        &lt;input type="email" id="email" name="email" required&gt;
+        
+        &lt;label for="age"&gt;Âge :&lt;/label&gt;
+        &lt;input type="number" id="age" name="age" min="18" max="100"&gt;
+        
+        &lt;label for="pays"&gt;Pays :&lt;/label&gt;
+        &lt;select id="pays" name="pays"&gt;
+            &lt;option value=""&gt;Sélectionnez un pays&lt;/option&gt;
+            &lt;option value="bf"&gt;Burkina Faso&lt;/option&gt;
+            &lt;option value="ci"&gt;Côte d'Ivoire&lt;/option&gt;
+            &lt;option value="sn"&gt;Sénégal&lt;/option&gt;
+            &lt;option value="ml"&gt;Mali&lt;/option&gt;
+        &lt;/select&gt;
+        
+        &lt;label&gt;Intérêts :&lt;/label&gt;
+        &lt;input type="checkbox" id="tech" name="interets" value="tech"&gt;
+        &lt;label for="tech"&gt;Technologie&lt;/label&gt;
+        
+        &lt;input type="checkbox" id="business" name="interets" value="business"&gt;
+        &lt;label for="business"&gt;Business&lt;/label&gt;
+        
+        &lt;label&gt;Niveau :&lt;/label&gt;
+        &lt;input type="radio" id="debutant" name="niveau" value="debutant"&gt;
+        &lt;label for="debutant"&gt;Débutant&lt;/label&gt;
+        
+        &lt;input type="radio" id="avance" name="niveau" value="avance"&gt;
+        &lt;label for="avance"&gt;Avancé&lt;/label&gt;
+        
+        &lt;label for="message"&gt;Message :&lt;/label&gt;
+        &lt;textarea id="message" name="message" rows="4" cols="50"&gt;&lt;/textarea&gt;
+        
+        &lt;button type="submit"&gt;Envoyer&lt;/button&gt;
+        &lt;button type="reset"&gt;Effacer&lt;/button&gt;
+    &lt;/fieldset&gt;
+&lt;/form&gt;
+        </div>
+
+        <h3>Types d'inputs HTML5 :</h3>
+        <ul>
+            <li><code>text</code> : Texte simple</li>
+            <li><code>email</code> : Adresse email (validation automatique)</li>
+            <li><code>password</code> : Mot de passe (masqué)</li>
+            <li><code>number</code> : Nombre</li>
+            <li><code>date</code> : Date</li>
+            <li><code>tel</code> : Numéro de téléphone</li>
+            <li><code>url</code> : URL (validation automatique)</li>
+            <li><code>search</code> : Champ de recherche</li>
+        </ul>
+
+        <div class="exercice">
+            <h3>💻 Exercice pratique</h3>
+            <p><strong>Créez un formulaire de contact :</strong></p>
+            <ol>
+                <li>Nom et prénom (obligatoire)</li>
+                <li>Email (obligatoire, avec validation)</li>
+                <li>Sujet (liste déroulante)</li>
+                <li>Message (zone de texte)</li>
+                <li>Boutons d'envoi et d'effacement</li>
+            </ol>
+        </div>
+    </div>
+
+    <div class="quiz">
+        <h3>🧠 Quiz de validation</h3>
+        <p><strong>Testez vos connaissances :</strong></p>
+        <ol>
+            <li>Quelle balise utilise-t-on pour le titre principal d'une page ?</li>
+            <li>Quelle est la différence entre &lt;strong&gt; et &lt;em&gt; ?</li>
+            <li>Pourquoi utiliser les balises sémantiques ?</li>
+            <li>Quel attribut rend un champ de formulaire obligatoire ?</li>
+            <li>Comment créer un lien qui ouvre dans un nouvel onglet ?</li>
+        </ol>
+    </div>
+
+    <div class="module">
+        <h2>🎯 Résumé et prochaines étapes</h2>
+        
+        <h3>✅ Ce que vous avez appris :</h3>
+        <ul>
+            <li>Structure de base d'un document HTML5</li>
+            <li>Balises de contenu essentielles</li>
+            <li>Balises sémantiques pour l'accessibilité</li>
+            <li>Création de formulaires interactifs</li>
+            <li>Bonnes pratiques de développement</li>
+        </ul>
+
+        <h3>🚀 Prochaines étapes recommandées :</h3>
+        <ol>
+            <li><strong>CSS3</strong> : Apprenez à styliser vos pages</li>
+            <li><strong>JavaScript</strong> : Ajoutez de l'interactivité</li>
+            <li><strong>Responsive Design</strong> : Adaptez vos sites aux mobiles</li>
+            <li><strong>Accessibilité</strong> : Rendez vos sites accessibles à tous</li>
+        </ol>
+
+        <div class="objectif">
+            <h3>🎉 Félicitations !</h3>
+            <p>Vous maîtrisez maintenant les bases d'HTML5 ! Vous pouvez créer des pages web structurées et accessibles. Continuez à pratiquer et explorez les cours CSS3 et JavaScript d'Akowé pour devenir un développeur web complet.</p>
+        </div>
+    </div>
+
+    <div style="text-align: center; margin-top: 40px; padding: 20px; background: #f3f4f6; border-radius: 12px;">
+        <h3>📚 Ressources complémentaires</h3>
+        <p>Consultez la documentation officielle : <a href="https://developer.mozilla.org/fr/docs/Web/HTML" target="_blank">MDN HTML</a></p>
+        <p>Pratiquez en ligne : <a href="https://www.w3schools.com/html/" target="_blank">W3Schools HTML</a></p>
+        <p><strong>Prochain cours Akowé :</strong> "Maîtriser CSS3" 🎨</p>
+    </div>
+</body>
+</html>
+

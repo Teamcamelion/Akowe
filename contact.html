@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactez-nous - Akowé</title>
+    <meta name="description" content="Contactez l'équipe Akowé pour toute question sur nos formations, partenariats ou support technique.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One:wght@400&family=Comic+Neue:wght@300;400;700&family=Bubblegum+Sans&family=Kalam:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="contact-styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span class="logo-text">Akowé</span>
+                    </a>
+                </div>
+                
+                <ul class="nav-menu" id="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="courses.html" class="nav-link">Cours</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="index.html#certifications" class="nav-link">Certifications</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" class="nav-link">À propos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link active">Contact</a>
+                    </li>
+                </ul>
+                
+                <div class="nav-auth">
+                    <a href="#login" class="btn btn-outline">Connexion</a>
+                    <a href="#register" class="btn btn-primary">S'inscrire</a>
+                </div>
+                
+                <div class="nav-toggle" id="nav-toggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="contact-hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="title-line">Contactez</span>
+                        <span class="title-line highlight">Akowé</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        Nous sommes là pour vous accompagner dans votre parcours d'apprentissage. 
+                        N'hésitez pas à nous écrire !
+                    </p>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <i class="fas fa-clock"></i>
+                            <span>Réponse sous 24h</span>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-headset"></i>
+                            <span>Support 7j/7</span>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-users"></i>
+                            <span>Équipe dédiée</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="contact-illustration">
+                        <div class="floating-icon icon-1">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="floating-icon icon-2">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="floating-icon icon-3">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <div class="floating-icon icon-4">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-card">
+                            <div class="card-header">
+                                <i class="fas fa-paper-plane"></i>
+                                <span>Message envoyé !</span>
+                            </div>
+                            <div class="card-content">
+                                <p>Merci pour votre message. Nous vous répondrons rapidement !</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Methods -->
+    <section class="contact-methods">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nos moyens de contact</h2>
+                <p>Choisissez le moyen qui vous convient le mieux</p>
+            </div>
+            
+            <div class="methods-grid">
+                <div class="method-card" data-method="email">
+                    <div class="method-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Email</h3>
+                    <p>Pour toutes vos questions générales</p>
+                    <div class="method-details">
+                        <span class="method-value">contact@akowe.com</span>
+                        <button class="method-action" onclick="copyToClipboard('contact@akowe.com')">
+                            <i class="fas fa-copy"></i>
+                            Copier
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="method-card" data-method="phone">
+                    <div class="method-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3>Téléphone</h3>
+                    <p>Support technique et assistance</p>
+                    <div class="method-details">
+                        <span class="method-value">+229 XX XX XX XX</span>
+                        <button class="method-action" onclick="callNumber('+229XXXXXXXX')">
+                            <i class="fas fa-phone"></i>
+                            Appeler
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="method-card" data-method="whatsapp">
+                    <div class="method-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3>WhatsApp</h3>
+                    <p>Chat direct et support rapide</p>
+                    <div class="method-details">
+                        <span class="method-value">+229 XX XX XX XX</span>
+                        <button class="method-action" onclick="openWhatsApp('+229XXXXXXXX')">
+                            <i class="fab fa-whatsapp"></i>
+                            Chat
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="method-card" data-method="address">
+                    <div class="method-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Adresse</h3>
+                    <p>Notre siège principal</p>
+                    <div class="method-details">
+                        <span class="method-value">Porto-Novo, Akonaboè - Bénin</span>
+                        <button class="method-action" onclick="openMaps('Porto-Novo, Akonaboè, Bénin')">
+                            <i class="fas fa-directions"></i>
+                            Itinéraire
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="contact-form-section">
+        <div class="container">
+            <div class="form-container">
+                <div class="form-header">
+                    <h2>Envoyez-nous un message</h2>
+                    <p>Remplissez le formulaire ci-dessous et nous vous répondrons rapidement</p>
+                </div>
+                
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">Prénom *</label>
+                            <input type="text" id="firstName" name="firstName" required>
+                            <div class="input-icon">
+                                <i class="fas fa-user"></i>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Nom *</label>
+                            <input type="text" id="lastName" name="lastName" required>
+                            <div class="input-icon">
+                                <i class="fas fa-user"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                            <div class="input-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Téléphone</label>
+                            <input type="tel" id="phone" name="phone">
+                            <div class="input-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject">Sujet *</label>
+                        <select id="subject" name="subject" required>
+                            <option value="">Sélectionnez un sujet</option>
+                            <option value="general">Question générale</option>
+                            <option value="course">Information sur un cours</option>
+                            <option value="technical">Support technique</option>
+                            <option value="partnership">Partenariat</option>
+                            <option value="feedback">Retour d'expérience</option>
+                            <option value="other">Autre</option>
+                        </select>
+                        <div class="input-icon">
+                            <i class="fas fa-tag"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" rows="6" required placeholder="Décrivez votre demande en détail..."></textarea>
+                        <div class="input-icon">
+                            <i class="fas fa-comment"></i>
+                        </div>
+                        <div class="char-counter">
+                            <span id="charCount">0</span>/500 caractères
+                        </div>
+                    </div>
+                    
+                    <div class="form-group checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="newsletter" name="newsletter">
+                            <span class="checkmark"></span>
+                            Je souhaite recevoir les actualités et offres d'Akowé
+                        </label>
+                    </div>
+                    
+                    <div class="form-group checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="privacy" name="privacy" required>
+                            <span class="checkmark"></span>
+                            J'accepte la <a href="#" class="privacy-link">politique de confidentialité</a> *
+                        </label>
+                    </div>
+                    
+                    <button type="submit" class="btn-submit">
+                        <span class="btn-text">Envoyer le message</span>
+                        <span class="btn-icon">
+                            <i class="fas fa-paper-plane"></i>
+                        </span>
+                        <div class="btn-loading">
+                            <i class="fas fa-spinner fa-spin"></i>
+                        </div>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Questions fréquentes</h2>
+                <p>Retrouvez les réponses aux questions les plus courantes</p>
+            </div>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Comment puis-je m'inscrire à un cours ?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>L'inscription est très simple ! Rendez-vous sur notre page cours, choisissez la formation qui vous intéresse et cliquez sur "S'inscrire". Vous recevrez un email de confirmation avec tous les détails.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Les certificats sont-ils reconnus ?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Oui ! Nos certificats sont reconnus par les entreprises et institutions en Afrique francophone. Ils attestent de vos compétences acquises et sont un véritable atout pour votre CV.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Puis-je suivre les cours sur mobile ?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolument ! Notre plateforme est entièrement responsive et optimisée pour mobile. Vous pouvez apprendre où que vous soyez, quand vous voulez.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Y a-t-il un support technique ?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Oui, notre équipe de support est disponible 7j/7 pour vous aider. Contactez-nous par email, téléphone ou WhatsApp pour toute assistance technique.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Puis-je annuler mon abonnement ?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Bien sûr ! Vous pouvez annuler votre abonnement à tout moment depuis votre espace personnel. Aucun frais d'annulation ne sera appliqué.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <a href="index.html" class="logo">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span class="logo-text">Akowé</span>
+                        </a>
+                    </div>
+                    <p class="footer-description">
+                        La plateforme de micro-formations certifiantes pour l'Afrique francophone. 
+                        Siège principal : Porto-Novo, Akonaboè - Bénin.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Formations</h3>
+                    <ul class="footer-links">
+                        <li><a href="courses.html">Tous les cours</a></li>
+                        <li><a href="courses.html?category=tech">Technologie</a></li>
+                        <li><a href="courses.html?category=business">Business</a></li>
+                        <li><a href="courses.html?category=design">Design</a></li>
+                        <li><a href="courses.html?category=marketing">Marketing</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Entreprise</h3>
+                    <ul class="footer-links">
+                        <li><a href="about.html">À propos</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">Carrières</a></li>
+                        <li><a href="#">Partenaires</a></li>
+                        <li><a href="#">Presse</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Support</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Centre d'aide</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Conditions d'utilisation</a></li>
+                        <li><a href="#">Politique de confidentialité</a></li>
+                        <li><a href="#">Cookies</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Pays desservis</h3>
+                    <div class="country-flags">
+                        <div class="country-item">
+                            <span class="flag">🇧🇯</span>
+                            <span class="country-name">Bénin (Siège principal - Porto-Novo)</span>
+                        </div>
+                        <div class="country-item">
+                            <span class="flag">🇨🇮</span>
+                            <span class="country-name">Côte d'Ivoire</span>
+                        </div>
+                        <div class="country-item">
+                            <span class="flag">🇸🇳</span>
+                            <span class="country-name">Sénégal</span>
+                        </div>
+                        <div class="country-item">
+                            <span class="flag">🇲🇱</span>
+                            <span class="country-name">Mali</span>
+                        </div>
+                        <div class="country-item">
+                            <span class="flag">🇧🇫</span>
+                            <span class="country-name">Burkina Faso</span>
+                        </div>
+                        <div class="country-item">
+                            <span class="flag">🇳🇪</span>
+                            <span class="country-name">Niger</span>
+                        </div>
+                        <div class="country-item">
+                            <span class="flag">🇹🇬</span>
+                            <span class="country-name">Togo</span>
+                        </div>
+                        <div class="country-item">
+                            <span class="flag">🇨🇲</span>
+                            <span class="country-name">Cameroun</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-contact">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>contact@akowe.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+229 XX XX XX XX</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Porto-Novo, Akonaboè - Bénin</span>
+                    </div>
+                </div>
+                <div class="footer-copyright">
+                    <p>&copy; 2024 Akowé. Tous droits réservés.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top" onclick="scrollToTop()" aria-label="Retour en haut">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+    <script src="contact-script.js"></script>
+</body>
+</html>
